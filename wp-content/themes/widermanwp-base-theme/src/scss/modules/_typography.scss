@@ -2,7 +2,7 @@
 
 // typography
 h1, h2, h3, h4, h5, h6 {
-    @include font($primary-font, $medium);
+    @include font($secondary-font, $bold);
     margin-bottom: 0;
     &.styled {
         position: relative;
@@ -23,8 +23,9 @@ h1, h2, h3, h4, h5, h6 {
     }
 }
 h1, .h1 {
-    font-size: 50px;
-    line-height: 1.22;
+    font-size: 72px;
+    line-height: 1.02;
+    letter-spacing: -2px;
     @include respond-to-mob('x-large') {
         font-size: 36px;
         line-height: 1.22;
@@ -34,8 +35,10 @@ h1, .h1 {
     }
 }
 h2, .h2 {
-    font-size: 42px;
-    line-height: 1.2;
+    font-size: 48px;
+    font-weight: $semi-bold;
+    line-height: 1.12;
+    letter-spacing: -1px;
     @include respond-to-mob('x-large') {
         font-size: 32px;
         line-height: 1.2;
@@ -43,15 +46,19 @@ h2, .h2 {
 }
 h3, .h3 {
     font-size: 36px;
-    line-height: 1.22;
+    font-weight: $semi-bold;
+    line-height: 1.18;
+    letter-spacing: -0.5px;
     @include respond-to-mob('x-large') {
         font-size: 28px;
         line-height: 1.2;
     }
 }
 h4, .h4 {
-    font-size: 32px;
-    line-height: 1.22;
+    font-size: 24px;
+    font-weight: $semi-bold;
+    line-height: 1.25;
+    letter-spacing: -0.2px;
     @include respond-to-mob('x-large') {
         font-size: 24px;
         line-height: 1.21;
@@ -75,9 +82,10 @@ h6, .h6 {
 }
 p {
     @include font($secondary-font, $regular);
-    font-size: 15px;
-    line-height: 1.4;
-    margin-bottom: calc(15px * 1.4);
+    font-size: 16px;
+    line-height: 1.55;
+    letter-spacing: 0;
+    margin-bottom: calc(16px * 1.55);
     @include respond-to-mob('s-desk') {
         font-size: 14px;
         line-height: 1.43;
