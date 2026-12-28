@@ -3,13 +3,13 @@
 */
 
 /* Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
-$active-primary: 'Inter', serif;
+$active-primary: 'Funnel Sans', sans-serif;
 
 // Font family
 $primary-font: $active-primary;
-$secondary-font: $active-primary;
+$secondary-font: 'Funnel Display', sans-serif;
 
 // Font weights
 $thin: 100;
@@ -31,17 +31,17 @@ $expanded: 125%;
 
 
 /* Colors */
-$primary-color:             #734fb5;
-$secondary-color:           #e9e9e9;
+$primary-color:             #9f8be7;
+$secondary-color:           #ddf160;
 $tertiary-color:            #192537;
-$border-color:              #bb9181;
+$border-color:              #e0dddb;
 $blue:						#3300ff;
 $grey:						#979797;
 $input-error:               #f44336;
 $input-success:             #26b735;
-$primary-bg:                #ffffff;
-$secondary-bg:              #f4f4f4;
-$primary-font-color:        #333333;
+$primary-bg:                #faf7f6;
+$secondary-bg:              #ffffff;
+$primary-font-color:        #161616;
 $secondary-font-color:      #ffffff;
 
 
